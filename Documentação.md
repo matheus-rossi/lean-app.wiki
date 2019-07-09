@@ -1,4 +1,4 @@
-<h1>Welcome to the lean-app wiki!</h1>
+<h1>Bem vindo a Wiki do LeanApp</h1>
 
 <h2>Fórmulas de Calculo</h2>
 
